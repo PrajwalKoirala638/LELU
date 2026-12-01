@@ -2,8 +2,8 @@
   git2rdata: 0.4.0
   optimize: yes
   NA string: NA
-  hash: 23a6520998b616f843f1c8bb4367dfa95db84051
-  data_hash: b2e7ba9e9db64b11fbc440fbe2a71961f0c4df57
+  hash: 80c9ac7ac8273bd413ea17f91297bb5478e3a558
+  data_hash: 02348361a889cd6422d74b444859b7fe1517ad81
 'Tax #':
   class: character
 Officer last name:
@@ -94,6 +94,7 @@ Current command:
   - 046 DET
   - 046 DV SQD
   - 046 PCT
+  - 046 PCT FTU
   - 047 DET
   - 047 DV SQD
   - 047 PCT
@@ -104,12 +105,14 @@ Current command:
   - 049 DET
   - 049 DV SQD
   - 049 PCT
+  - 049 PCT FTU
   - 050 DET
   - 050 DV SQD
   - 050 PCT
   - 052 DET
   - 052 DV SQD
   - 052 PCT
+  - 052 PCT FTU
   - 060 CONEY ISL
   - 060 DET
   - 060 DV SQD
@@ -139,6 +142,7 @@ Current command:
   - 070 DET
   - 070 DV SQD
   - 070 PCT
+  - 070 PCT FTU
   - 071 DET
   - 071 DV SQD
   - 071 PCT
@@ -219,6 +223,7 @@ Current command:
   - 109 DET
   - 109 DV SQD
   - 109 PCT
+  - 109 PCT FTU
   - 110 DET
   - 110 DV SQD
   - 110 PCT
@@ -232,6 +237,7 @@ Current command:
   - 113 DET
   - 113 DV SQD
   - 113 PCT
+  - 113 PCT FTU
   - 114 DET
   - 114 DV SQD
   - 114 PCT
@@ -442,7 +448,6 @@ Current command:
   - CRM CTL
   - CRS/AU
   - CS BODY CAM
-  - CS FORCE AU
   - CSO
   - CSO INV
   - CT BUR
@@ -597,6 +602,7 @@ Current command:
   - DCER
   - DCER CU
   - DCINTCT
+  - DCLM FMLU
   - DCLR
   - DCMB
   - DCMB AMD
@@ -964,6 +970,7 @@ Current command:
   - OFFICE PB
   - OFFICE RMB
   - OFFICE SSB
+  - OFFICE TRANSIT
   - OFSCSRG
   - OLR
   - OMAP
@@ -1022,7 +1029,6 @@ Current command:
   - PBBX ORCHARD
   - PBBX SC
   - PBBX SU
-  - PBBX SU NST
   - PBBX SU PST
   - PBBX TF
   - PBBX YANKEE
@@ -1104,9 +1110,11 @@ Current command:
   - PSA 1
   - PSA 2
   - PSA 3
+  - PSA 3 FTU
   - PSA 4
   - PSA 5
   - PSA 6
+  - PSA 6 FTU
   - PSA 7
   - PSA 8
   - PSA 9
@@ -1273,6 +1281,7 @@ Current command:
   - TAXI UT
   - TB
   - TB ATU
+  - TB ATU 1
   - TB ATU 3
   - TB BK
   - TB BK TF
@@ -1288,7 +1297,6 @@ Current command:
   - TB CAN
   - TB CRM ANLYS
   - TB CW VTF
-  - TB CWPP
   - TB DT01
   - TB DT02
   - TB DT03
@@ -1386,6 +1394,7 @@ Current command:
   - VICE MAJOR
   - WAREHOUSE
   - WARRSEC
+  - WF INT & SEP
   - WF MGMT & REC
   - WTC CMD
   - YOUTH STRAT
@@ -1474,6 +1483,7 @@ Current command:
   - 51
   - 1239
   - 52
+  - 283
   - 53
   - 1241
   - 54
@@ -1484,12 +1494,14 @@ Current command:
   - 57
   - 1243
   - 58
+  - 302
   - 59
   - 1244
   - 60
   - 61
   - 1245
   - 62
+  - 402
   - 63
   - 64
   - 1246
@@ -1519,6 +1531,7 @@ Current command:
   - 80
   - 1255
   - 81
+  - 405
   - 82
   - 1256
   - 83
@@ -1599,6 +1612,7 @@ Current command:
   - 132
   - 1284
   - 133
+  - 581
   - 134
   - 1285
   - 135
@@ -1612,6 +1626,7 @@ Current command:
   - 140
   - 1288
   - 141
+  - 603
   - 142
   - 1289
   - 143
@@ -1822,7 +1837,6 @@ Current command:
   - 315
   - 316
   - 317
-  - 518
   - 319
   - 320
   - 321
@@ -1977,6 +1991,7 @@ Current command:
   - 439
   - 440
   - 441
+  - 762
   - 442
   - 443
   - 444
@@ -2344,6 +2359,7 @@ Current command:
   - 759
   - 761
   - 1394
+  - 915
   - 763
   - 1337
   - 764
@@ -2402,7 +2418,6 @@ Current command:
   - 813
   - 814
   - 815
-  - 1212
   - 816
   - 817
   - 818
@@ -2484,9 +2499,11 @@ Current command:
   - 881
   - 882
   - 883
+  - 1158
   - 884
   - 885
   - 886
+  - 1168
   - 887
   - 888
   - 889
@@ -2653,6 +2670,7 @@ Current command:
   - 1028
   - 1029
   - 1030
+  - 1196
   - 1031
   - 1032
   - 1033
@@ -2668,7 +2686,6 @@ Current command:
   - 1043
   - 1044
   - 1045
-  - 1046
   - 1047
   - 1048
   - 1049
@@ -2766,6 +2783,7 @@ Current command:
   - 1132
   - 1133
   - 1134
+  - 1198
   - 1397
   - 1135
   - 1136
@@ -3052,6 +3070,7 @@ CCRB complaint disposition:
   - Mediated
   - Mediation Attempted
   - Miscellaneous
+  - Miscellaneous - Subject Deceased
   - Miscellaneous - Subject Resigned
   - Miscellaneous - Subject Retired
   - Miscellaneous - Subject Terminated
@@ -3085,6 +3104,7 @@ CCRB complaint disposition:
   - 9
   - 10
   - 11
+  - 33
   - 12
   - 13
   - 14
@@ -3340,6 +3360,7 @@ NYPD Penalty:
   - 'Closed Administratively (Command Discipline - A) / Vacation: 0.25 days'
   - 'Closed Administratively (Command Discipline - A) / Vacation: 0.50 days'
   - 'Closed Administratively (Command Discipline - A) / Vacation: 0.50 days / Instructions'
+  - 'Closed Administratively (Command Discipline - A) / Vacation: 0.75 days / Instructions'
   - 'Closed Administratively (Command Discipline - A) / Vacation: 1 day'
   - 'Closed Administratively (Command Discipline - A) / Vacation: 1 day / Instructions'
   - 'Closed Administratively (Command Discipline - A) / Vacation: 2 days'
@@ -3584,6 +3605,7 @@ NYPD Penalty:
   - 189
   - 185
   - 226
+  - 243
   - 206
   - 207
   - 4
@@ -4186,6 +4208,7 @@ Command at incident:
   class: factor
   labels:
   - 001 DET
+  - 001 DV SQD
   - 001 PCT
   - 001PCT
   - '005'
@@ -4347,7 +4370,6 @@ Command at incident:
   - 060 PCT FTU
   - '061'
   - 061 DET
-  - 061 DV SQD
   - 061 PCT
   - '062'
   - 062 DET
@@ -4373,6 +4395,7 @@ Command at incident:
   - 069
   - 069 DET
   - 069 PCT
+  - 069 PCT FTU
   - 069PCT
   - 069TH
   - '070'
@@ -4901,6 +4924,7 @@ Command at incident:
   - CAB
   - CAB COD
   - CAD CAS
+  - CCCS JUV STRAT
   - CD IRS
   - CD OFF
   - CD OP/D
@@ -5003,6 +5027,7 @@ Command at incident:
   - DBQS
   - DBQS OP
   - DBSI
+  - DBXN ECT
   - DC C TR
   - DC DAO
   - DC OPER
@@ -5172,6 +5197,7 @@ Command at incident:
   - LEG BUR
   - LIC DIV
   - LMSI PMO
+  - M ASCS
   - M CHILD
   - M COURT
   - M E L D
@@ -5204,6 +5230,7 @@ Command at incident:
   - MN CAS
   - MN CRT
   - MN IRT
+  - MN SU ALU
   - MN SU CRT
   - MN SU ECT
   - MN VICE
@@ -5223,6 +5250,7 @@ Command at incident:
   - MS TD UNIT
   - MS TIMES SQ
   - MS VICE
+  - MSS TF
   - MTN DET
   - MTN PCT
   - MTS (014) PCT
@@ -5287,6 +5315,7 @@ Command at incident:
   - NBQN MAJOR
   - NBQS MAJOR
   - NBSI MAJOR
+  - NBXN MAJOR
   - ND BKSI
   - ND BS-W
   - ND BXCI
@@ -5381,6 +5410,7 @@ Command at incident:
   - PBMS SC
   - PBMS SCOOTER
   - PBMS SU
+  - PBMS SU NST
   - PBMS SU PST
   - PBMS TF
   - PBQ/N
@@ -5391,7 +5421,9 @@ Command at incident:
   - PBQN FMP
   - PBQN SC
   - PBQN SU
+  - PBQN SU NST
   - PBQN SU PST
+  - PBQN TENNIS
   - PBQN/TF
   - PBQNT/F
   - PBQS
@@ -5457,10 +5489,12 @@ Command at incident:
   - PSA 2
   - PSA 2 and 073 PCT
   - PSA 3
+  - PSA 3 FTU
   - PSA 4
   - PSA 5
   - PSA 5 FTU
   - PSA 6
+  - PSA 6 FTU
   - PSA 7
   - PSA 7 FTU
   - PSA 8
@@ -5498,6 +5532,7 @@ Command at incident:
   - Q/S-ND
   - Q/S ND
   - QA DCSI
+  - QAS
   - QB SSZC
   - QB SSZN
   - QM SEC
@@ -5636,6 +5671,7 @@ Command at incident:
   - TB DT34
   - TB DTO4
   - TB H/O
+  - TB K9
   - TB M
   - TB M TIMES SQ
   - TB M/TF
@@ -5760,6 +5796,7 @@ Command at incident:
   - YTH SS
   index:
   - 1
+  - 1574
   - 2
   - 3
   - 4
@@ -5921,7 +5958,6 @@ Command at incident:
   - 1561
   - 138
   - 139
-  - 1540
   - 140
   - 141
   - 142
@@ -5947,6 +5983,7 @@ Command at incident:
   - 161
   - 162
   - 163
+  - 1575
   - 164
   - 165
   - 166
@@ -6475,6 +6512,7 @@ Command at incident:
   - 652
   - 653
   - 1457
+  - 1576
   - 654
   - 655
   - 656
@@ -6577,6 +6615,7 @@ Command at incident:
   - 738
   - 739
   - 740
+  - 1577
   - 741
   - 742
   - 743
@@ -6746,6 +6785,7 @@ Command at incident:
   - 887
   - 888
   - 889
+  - 1578
   - 890
   - 891
   - 892
@@ -6778,6 +6818,7 @@ Command at incident:
   - 918
   - 1491
   - 919
+  - 1579
   - 920
   - 1464
   - 1526
@@ -6797,6 +6838,7 @@ Command at incident:
   - 1473
   - 931
   - 1531
+  - 1580
   - 932
   - 933
   - 934
@@ -6861,6 +6903,7 @@ Command at incident:
   - 992
   - 993
   - 994
+  - 1581
   - 995
   - 996
   - 997
@@ -6955,6 +6998,7 @@ Command at incident:
   - 1077
   - 1078
   - 1079
+  - 1582
   - 1080
   - 1081
   - 1082
@@ -6965,7 +7009,9 @@ Command at incident:
   - 1087
   - 1088
   - 1089
+  - 1583
   - 1090
+  - 1584
   - 1091
   - 1092
   - 1093
@@ -7031,10 +7077,12 @@ Command at incident:
   - 1149
   - 1150
   - 1151
+  - 1585
   - 1152
   - 1153
   - 1512
   - 1154
+  - 1586
   - 1155
   - 1545
   - 1156
@@ -7072,6 +7120,7 @@ Command at incident:
   - 1178
   - 1179
   - 1180
+  - 1587
   - 1181
   - 1182
   - 1183
@@ -7210,6 +7259,7 @@ Command at incident:
   - 1293
   - 1294
   - 1295
+  - 1588
   - 1296
   - 1297
   - 1298
@@ -7528,7 +7578,10 @@ Victim race/ethnicity at incident:
   - Mexican, Chicano/a (E); South Asian (R)
   - Mexican, Chicano/a (E); White/Caucasian (R)
   - Middle Eastern/North African (R)
+  - Middle Eastern/North African (R); Non-Hispanic/Latino (E)
+  - Middle Eastern/North African (R); Other (R)
   - 'Middle Eastern/North African (R); Other (R): Arab'
+  - 'Middle Eastern/North African (R); Other (R): Egyptian'
   - 'Middle Eastern/North African (R); Other (R): Mediterranean'
   - Middle Eastern/North African (R); Other Asian (R)
   - Middle Eastern/North African (R); Other Hispanic/Latino (E)
@@ -7546,6 +7599,7 @@ Victim race/ethnicity at incident:
   - Other (R)
   - 'Other (R):  Afro-Latino'
   - 'Other (R): "Arab"'
+  - 'Other (R): "Black Rhodesian"'
   - 'Other (R): "Indian" ; Other Pacific Island (R)'
   - 'Other (R): "Italian"'
   - 'Other (R): "Mixed"'
@@ -7562,11 +7616,13 @@ Victim race/ethnicity at incident:
   - 'Other (R): Asian ; Other Asian (R)'
   - 'Other (R): Asian American'
   - 'Other (R): Asian Indian; Other Asian (R)'
+  - 'Other (R): Azerbaijanji Jewish'
   - 'Other (R): Bangladesh; South Asian (R)'
   - 'Other (R): Bengali'
   - 'Other (R): Bengali; South Asian (R)'
   - 'Other (R): Black; Other Hispanic/Latino (E)'
   - 'Other (R): Brazilian'
+  - 'Other (R): Brazilian ; Other Hispanic/Latino (E)'
   - 'Other (R): brown skin'
   - 'Other (R): Carribbean'
   - 'Other (R): Colombian ; Other Hispanic/Latino (E)'
@@ -7632,6 +7688,7 @@ Victim race/ethnicity at incident:
   - 'Other (R): Spanish'
   - 'Other (R): Tajik'
   - 'Other (R): Turkish'
+  - 'Other (R): Ukrainian'
   - 'Other (R): Venezuela; Other Hispanic/Latino (E)'
   - 'Other (R): West Indian'
   - 'Other (R): White/Hispanic ; White/Caucasian (R)'
@@ -7780,7 +7837,10 @@ Victim race/ethnicity at incident:
   - 239
   - 167
   - 58
+  - 252
+  - 253
   - 59
+  - 254
   - 133
   - 60
   - 215
@@ -7798,6 +7858,7 @@ Victim race/ethnicity at incident:
   - 68
   - 69
   - 70
+  - 255
   - 171
   - 204
   - 71
@@ -7814,11 +7875,13 @@ Victim race/ethnicity at incident:
   - 206
   - 77
   - 78
+  - 256
   - 232
   - 79
   - 185
   - 186
   - 80
+  - 257
   - 81
   - 224
   - 82
@@ -7884,6 +7947,7 @@ Victim race/ethnicity at incident:
   - 104
   - 231
   - 128
+  - 258
   - 174
   - 105
   - 106

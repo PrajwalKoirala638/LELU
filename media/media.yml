@@ -5,8 +5,8 @@
   sorting:
   - Officer Name
   - Document
-  hash: ecf7609b6302c18edb6eb8c2fd265cb20846c077
-  data_hash: dd092d473aaff880c9cdb6b140c766a1de18949c
+  hash: 453d4c83adf4cbf192b070940234efb0e1d9c67e
+  data_hash: bbdfb219e865841948c2dc1348d611e7fb8be6a9
 Officer Name:
   class: character
 Document:
@@ -194,6 +194,7 @@ Precinct/Command:
   - Crime Stoppers unit
   - Criminal Intel Section
   - Criminal Justice Bureau
+  - CRT
   - Department of Homeless Services
   - Deputy Commissioner
   - DET BORO BKLYN NO HOMICIDE SQ
@@ -278,6 +279,7 @@ Precinct/Command:
   - MANHATTAN COURT SECTION
   - Manhattan Housing
   - Manhattan Housing Bureau
+  - Manhattan Midtown South
   - Manhattan North
   - Manhattan North CRT
   - Manhattan North narcotics
@@ -289,6 +291,7 @@ Precinct/Command:
   - Manhattan South Narcotics
   - Manhattan special victims unit
   - Manhattan Special Victims unit
+  - Manhattan Transit Bureau
   - Midtown North
   - Midtown North Precinct
   - Midtown South
@@ -406,6 +409,7 @@ Precinct/Command:
   - Transit Bureau District 3
   - TRANSIT BUREAU DISTRICT 33
   - Transit Bureau Special Operations
+  - Transit District 1
   - Transit District 12
   - Transit District 20
   - Transit District 3
@@ -599,6 +603,7 @@ Precinct/Command:
   - 97
   - 292
   - 365
+  - 405
   - 98
   - 377
   - 247
@@ -683,6 +688,7 @@ Precinct/Command:
   - 267
   - 130
   - 131
+  - 406
   - 132
   - 403
   - 133
@@ -694,6 +700,7 @@ Precinct/Command:
   - 136
   - 137
   - 138
+  - 407
   - 139
   - 386
   - 140
@@ -811,6 +818,7 @@ Precinct/Command:
   - 339
   - 298
   - 287
+  - 408
   - 204
   - 355
   - 205
